@@ -1,6 +1,1 @@
-line1
-line2 #git is a software and git hub is a platform
-line3
-line4
-line5
-line6
+hi i am master branch
